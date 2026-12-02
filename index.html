@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RUSH HOUR 119 — 프로토타입</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@latest/dist/galmuri.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <div id="hud">
+    <div class="chip" id="stageName">RUSH HOUR <b>119</b></div>
+    <div class="chip" id="timeBox"><span>골든타임</span><div id="bar"><div id="barFill"></div></div><span id="timeText">05:00</span></div>
+    <div class="chip" id="callsChip">차주 호출 <span id="calls">0</span></div>
+    <button id="forceBtn" title="불법주차 차량을 즉시 치웁니다">강제처분 ×<span id="forceLeft">1</span></button>
+    <button id="muteBtn" title="소리 켜기/끄기">♪ ON</button>
+  </div>
+  <div id="wrap">
+    <canvas id="cv"></canvas>
+    <div id="bubble"></div>
+  </div>
+  <div id="hint"></div>
+</div>
+<div id="overlay"><div class="box" id="obox"></div></div>
+
+<!-- 스크립트는 이 순서대로 불러와야 합니다 (모두 전역 변수를 공유) -->
+<script src="js/config.js"></script>
+<script src="js/stages.js"></script>
+<script src="js/solver.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/canvas.js"></script>
+<script src="js/state.js"></script>
+<script src="js/input.js"></script>
+<script src="js/game.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/render.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
